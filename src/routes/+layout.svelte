@@ -18,7 +18,7 @@
 
 <div class="flex flex-col root">
 	<Header />
-	<main class="grow">
+	<main class="grow place-items-center">
 		{@render children()}
 	</main>
 	<Footer />

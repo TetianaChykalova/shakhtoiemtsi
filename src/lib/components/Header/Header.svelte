@@ -1,5 +1,8 @@
+<script lang='ts'>
+	import { resolve } from "$app/paths";
+</script>
 <header class='header bg-primary p-4'>
-  <p>Шахтоємці</p>
+  <a href={resolve('/')}>Шахтоємці</a>
 </header>
 
 <style>
