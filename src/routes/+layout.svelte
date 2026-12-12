@@ -6,6 +6,7 @@
 	import '#lib/styles/theme.css';
 	import Header from '#lib/components/Header/Header.svelte';
 	import Footer from '#lib/components/Footer/Footer.svelte';
+	import WarningModal from '#lib/components/WarningModal/WarningModal.svelte';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -22,6 +23,7 @@
 	</main>
 	<Footer />
 </div>
+<WarningModal />
 
 <style>
 	.root {
