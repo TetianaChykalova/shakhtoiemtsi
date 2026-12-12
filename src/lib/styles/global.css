@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+    --color-primary: var(--color-primary-value);
+    --color-secondary: var(--color-secondary-value);
+    --color-background: var(--color-background-value);
+    --color-surface: var(--color-surface-value);
+    --color-text: var(--color-text-value);
+    --color-border: var(--color-border-value);
+}
