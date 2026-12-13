@@ -8,5 +8,8 @@
 	const { event }: Props = $props();
 </script>
 
-<p>{event.date}</p>
-<p>{event.event}</p>
+<div class='bg-primary h-full w-full'>
+	<p>{event.date}</p>
+	<p>{event.event}</p>
+</div>
+
