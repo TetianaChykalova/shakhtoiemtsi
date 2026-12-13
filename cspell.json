@@ -1,0 +1,21 @@
+{
+    "version": "0.2",
+    "language": "uk, en",
+    "import": ["@cspell/dict-uk-ua/cspell-ext.json"],
+    "dictionaryDefinitions": [
+    {
+      "name": "uk-project-words",
+      "path": "./dictionaries/uk.txt",
+      "addWords": true
+    },
+    {
+      "name": "en-project-words",
+      "path": "./dictionaries/en.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": [
+    "uk-project-words",
+    "en-project-words"
+  ]
+}

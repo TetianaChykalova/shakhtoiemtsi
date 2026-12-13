@@ -18,6 +18,7 @@
 		"format": "prettier --write ."
 	},
 	"devDependencies": {
+		"@cspell/dict-uk-ua": "^4.0.7",
 		"@eslint/js": "^10.0.1",
 		"@mdsvex/plugin-anchors": "^0.1.0",
 		"@mdsvex/plugin-callouts": "^0.1.0",

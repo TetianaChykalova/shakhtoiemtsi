@@ -1,5 +1,5 @@
 <header class='footer bg-primary p-4'>
-  <p>Про проект</p>
+  <p>Про проєкт</p>
 </header>
 
 <style>

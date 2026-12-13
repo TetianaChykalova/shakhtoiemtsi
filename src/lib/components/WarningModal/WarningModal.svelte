@@ -28,7 +28,7 @@
 			{:else}
       <div data-dialog="modal-xl" class="bg-white p-4 rounded-lg bg-red shadow-sm">
 				<p>На сайті є спойлери</p>
-				<button onclick={onClose} class="cursor-pointer">Зрозуміло</button>
+				<button onclick={onClose} class="cursor-pointer">Домовились</button>
       </div>
 			{/if}
 	</div>

@@ -18,7 +18,7 @@ export const chronology: ChronologyData[] = [
   },
   {
     date: '1956/57',
-    event: 'Джеронімо (12) приносить динаміт до школи'
+    event: 'Джеронімо приносить динаміт до школи'
   },
   {
     date: 'літо 1957',
@@ -26,7 +26,7 @@ export const chronology: ChronologyData[] = [
   },
   {
     date: 'липень 1965',
-    event: 'Смкрть Анжели'
+    event: 'Смерть Анжели'
   },
   {
     date: '17 серпня 1965',

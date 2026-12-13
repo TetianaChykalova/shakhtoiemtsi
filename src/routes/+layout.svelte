@@ -13,7 +13,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>Family Tree</title>
+	<title>Шахтоємці</title>
 </svelte:head>
 
 <div class="flex flex-col root">
