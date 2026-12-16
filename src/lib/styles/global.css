@@ -8,3 +8,7 @@
     --color-text: var(--color-text-value);
     --color-border: var(--color-border-value);
 }
+
+:root {
+    --spacing: 2px;
+}
