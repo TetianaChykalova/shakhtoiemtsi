@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { draw } from './helpers';
 
 	type LoadingState = 'loading' | 'done' | 'error';
 
@@ -12,6 +13,7 @@
 		const autosize = () => {
 			const width = canvasWrapper.clientWidth;
 			const height = canvasWrapper.clientHeight;
+			// TODO: retina display
 
 			if (!width || !height) {
 				display = 'error';
@@ -20,6 +22,7 @@
 
 			canvas.width = width;
 			canvas.height = height;
+			draw(canvas);
 
 			display = 'done';
 		};
@@ -41,6 +44,14 @@
 	<h1 class="text-center shrink-0">Родина Кардинал</h1>
 
 	<div bind:this={canvasWrapper} class="flex-1 min-h-0 min-w-0 p-10 flex">
-		<canvas bind:this={canvas} class="flex-1 min-h-0 min-w-0 block border bg-secondary"></canvas>
+		<canvas bind:this={canvas} class="canvas flex-1 min-h-0 min-w-0 block border bg-secondary">
+			Ваш браузер не підтримує canvas.
+		</canvas>
 	</div>
 </div>
+
+<style>
+	.canvas {
+		image-rendering: pixelated;
+	}
+</style>
