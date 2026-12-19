@@ -11,18 +11,22 @@
 
 	onMount(() => {
 		const autosize = () => {
+			const ctx = canvas.getContext('2d');
+
 			const width = canvasWrapper.clientWidth;
 			const height = canvasWrapper.clientHeight;
-			// TODO: retina display
+			const dpr = window.devicePixelRatio || 1;
 
-			if (!width || !height) {
+			if (!ctx || !width || !height) {
 				display = 'error';
 				return;
 			}
 
-			canvas.width = width;
-			canvas.height = height;
-			draw(canvas);
+			canvas.width = Math.round(width * dpr);
+			canvas.height = Math.round(height * dpr);
+
+			ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+			draw(ctx, width, height);
 
 			display = 'done';
 		};
